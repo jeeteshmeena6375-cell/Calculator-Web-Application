@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Scientific Calculator</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="calculator.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Calculator -->
+        <div class="calculator">
+
+            <!-- Header -->
+            <div class="top-bar">
+
+                <h2>
+                    <i class="fa-solid fa-calculator"></i>
+                    Scientific Calculator
+                </h2>
+
+                <button id="themeBtn">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+            </div>
+
+            <!-- Live Clock -->
+            <div id="clock">
+                00:00:00
+            </div>
+
+            <!-- Expression -->
+            <div id="expression"></div>
+
+            <!-- Display -->
+            <input type="text" id="display" readonly placeholder="0">
+
+
+            <!-- Memory Buttons -->
+            <div class="memory-buttons">
+
+                <button class="memory" data-value="MC">MC</button>
+                <button class="memory" data-value="MR">MR</button>
+                <button class="memory" data-value="M+">M+</button>
+                <button class="memory" data-value="M-">M-</button>
+
+            </div>
+
+            <!-- Calculator Buttons -->
+            <div class="buttons">
+
+                <button class="function">AC</button>
+                <button class="function">⌫</button>
+                <button class="function">(</button>
+                <button class="function">)</button>
+                <button class="operator">÷</button>
+
+                <button>7</button>
+                <button>8</button>
+                <button>9</button>
+                <button class="operator">×</button>
+                <button class="function">√</button>
+
+                <button>4</button>
+                <button>5</button>
+                <button>6</button>
+                <button class="operator">−</button>
+                <button class="function">x²</button>
+
+                <button>1</button>
+                <button>2</button>
+                <button>3</button>
+                <button class="operator">+</button>
+                <button class="function">x³</button>
+
+                <button>%</button>
+                <button>0</button>
+                <button>.</button>
+                <button class="equal">=</button>
+                <button class="function">xʸ</button>
+
+                <button>π</button>
+                <button>e</button>
+                <button>sin</button>
+                <button>cos</button>
+                <button>tan</button>
+
+                <button>log</button>
+                <button>ln</button>
+                <button>x!</button>
+                <button>|x|</button>
+                <button>Rand</button>
+
+            </div>
+
+        </div>
+
+        <!-- History -->
+        <div class="history-panel">
+
+            <div class="history-header">
+
+                <h3>
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    History
+                </h3>
+
+                <button id="clearHistory">
+                    Clear
+                </button>
+
+            </div>
+
+            <div id="historyList">
+
+                <p>No Calculations Yet</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="calculator.js"></script>
+
+</body>
+
+</html>
